@@ -2,7 +2,7 @@
   'use strict';
 
   const CONFIG = {
-    APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbyhUeNuJMvRt5iemcryZ6DsAeESsCulurihVHSgsalrcOBsEPBxSXDiyn8an0mIGDUQyQ/exec'
+    APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbz8O3PizHq3YmEX9lI4wNkLC1GpO9tHE8WZTy9Jkmf1hA9-p8Iz436SHVry7_MJAh6LgQ/exec'
   };
   const form = document.getElementById('f');
   const input = document.getElementById('curp');
