@@ -109,3 +109,14 @@ figcaption{margin-top:24px;font-family:var(--f-dato);font-size:12.5px;color:var(
 *,*::before,*::after{animation:none!important;transition:none!important}
 .js .rv{opacity:1;translate:none}
 }
+
+.entrada{display:grid;gap:16px}
+.entrada .foto{aspect-ratio:2/1}
+.entrada .foto-2{clip-path:none}
+.afiche{display:block}.afiche img{display:block;width:100%;height:auto;border:1px solid var(--linea)}
+.temas{margin:0 0 24px;padding-left:20px;color:var(--tinta-2)}.temas li::marker{color:var(--naranja)}
+#posgrado{scroll-margin-top:90px}
+.evento{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start;padding-block:48px;border-top:1px solid var(--linea)}
+.evento:first-child{border-top:0;padding-top:0}
+.evento h2{font-size:clamp(26px,2.8vw,34px)}
+@media(max-width:760px){.evento{grid-template-columns:minmax(0,1fr);gap:24px}}
