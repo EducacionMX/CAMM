@@ -34,3 +34,8 @@
   }, { threshold: 0.12 });
   piezas.forEach((el) => ver.observe(el));
 })();
+
+for (const el of document.querySelectorAll('[data-hasta],[data-despues]')) {
+  const fin = el.dataset.hasta || el.dataset.despues;
+  el.hidden = (Date.now() >= Date.parse(fin)) === Boolean(el.dataset.hasta);
+}
